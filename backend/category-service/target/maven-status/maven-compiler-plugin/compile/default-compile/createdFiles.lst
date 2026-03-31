@@ -1,0 +1,5 @@
+com\example\categoryservice\controller\CategoryController.class
+com\example\categoryservice\CategoryServiceApplication.class
+com\example\categoryservice\entity\Category.class
+com\example\categoryservice\repository\CategoryRepository.class
+com\example\categoryservice\service\CategoryService.class
